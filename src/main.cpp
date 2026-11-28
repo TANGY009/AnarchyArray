@@ -98,14 +98,14 @@ static void ScanSignatures() {
         // InfinitySpread (Index 0-3)
         "E3 ?? ?? 2A E4 ?? ?? AA A5 ?? ?? 52 08 ?? ?? 51", // 1
         "E3 ?? ?? 2A 29 ?? ?? 51 E4 ?? ?? AA 65 ?? ?? 52", // 2
-        "E3 ?? ?? 2A E4 ?? ?? AA 85 ?? ?? 52 08 ?? ?? 11", // 3
+        "E3 ?? ?? 2A E4 ?? ?? AA 85 ?? ?? 52 08 ?? ?? 11", // 3 // 2
         "E3 ?? ?? 2A 29 ?? ?? 11 E4 ?? ?? AA 45 ?? ?? 52", // 4
         // SpongeLimit+ (Index 4)
         "C2 02 00 54 F7 13 40 F9 FF 16 00 F1", // 7
         // 1st CMP W8 #5 (Index 5)
-        "1F 15 00 71 E1 01 00 54 00 E4 00 6F 68 02 40 F9", // 5
+        //"1F 15 00 71 1F 15 00 71 01 02 00 54 00 E4 00 6F", // 5
         // 2nd MOV W1 #5 (Index 6)
-        "A1 00 80 52 ?? ?? 07 94 40 F7 07 36" // 6
+        //"A1 00 80 52 ?? ?? 07 94 ?? F7 07 36" // 6
     };
 
     g_PatchAddrs.assign(patternStrings.size(), 0);
@@ -270,9 +270,10 @@ void DrawMenu() {
         ApplyPatch(4, "1F 20 03 D5 ?? ?? ?? ?? FF 06 00 B1", spongePlus);
     }
 
+    /*
     ImGui::Text("Absorb Type");
     ImGui::SameLine();
-
+    
     const float sliderWidth = ImGui::GetFontSize() * 7.5f;
     ImGui::SetNextItemWidth(sliderWidth);
     ImGui::SliderInt("##absorbSlider", &absorbTypeVal, 0, kMaxAbsorbIdx, "%d");
@@ -393,6 +394,7 @@ void DrawMenu() {
         std::lock_guard<std::mutex> lock(g_boundsMutex);
         g_bounds[1].visible = false;
     }
+    */
 
     ImGui::End();
 }
@@ -414,6 +416,7 @@ static void* Initialize() {
     RegisterPreloaderTouch();
     ScanSignatures();
     LOGI("Initialization setup");
+    
     return nullptr;
 }
 
