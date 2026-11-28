@@ -39,38 +39,6 @@
 - 🧽 **SpongeRange+**  
   Sponges absorb far beyond their normal radius, wiping huge areas clean in seconds.  
 
-- 🔄 **AbsorbType for Sponge**  
-  Sponges don’t just absorb water; they’ll absorb lava, blocks, and more depending on config.  
-
-## 📖 Known AbsorbTypes
-
-- 0 = air
-- 1 = dirt
-- 2 = wood
-- 3 = block of iron, gold, redstone, emerald, diamond, netherite and coppper & its product (excluding copper grates and lapis), etc
-- 4 = copper grates
-- 5 = water (default)
-- 6 = lava
-- 7 = leaves
-- 8 = flowers, leaf litter, kelp, etc, plants
-- 9 = azalea, dried kelp, etc, solid plants
-- 10 = fire, soul fire
-- 11 = glass
-- 12 = tnt
-- 13 = ice (NOT blue or packed ice)
-- 14 = powdered snow
-- 15 = cactus
-- 16 = portal, end portal, end gateway portal
-- 17 = unknown
-- 18 = bubble column
-- 19 = unknown
-- 20 = decorated pot, decoration solids
-- 21 = ClientRequestPlaceholder
-- 22 = structure void
-- 23 = sand, stone, deeplate, etc, solids
-- 24 = torches, scaffolding, pot, non-solids
-- 25 = unknown
-
 ## ⚙️ Requirements
 
 - 🚀 [LeviLauncher](https://github.com/LiteLDev/LeviLaunchroid)
